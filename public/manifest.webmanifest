@@ -1,0 +1,16 @@
+{
+  "name": "PrismUI — Glass & Light Studio",
+  "short_name": "PrismUI",
+  "description": "Design frosted glass, light and mesh backdrops with your thumb. Export clean CSS, Tailwind or CSS variables.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06080F",
+  "theme_color": "#06080F",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
